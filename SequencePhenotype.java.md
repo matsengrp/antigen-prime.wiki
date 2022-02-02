@@ -5,6 +5,9 @@ I wrote a very rough draft of [SequencePhenotype.java](https://github.com/thienk
 On Monday's meeting, Erick said something about Strings and a Wrapper class. I think he meant generic class, since String is not a primitive type. At first, I tried including a type parameter, S, but it got too complex for an outline. A few String methods are used in the class, and  `public class SequencePhenotype<S extends String>` seems a little silly.
 
 ***
+[constants](https://github.com/thienktran/antigen/blob/f4317139b1d8c9b228f203b26c61847faf137322/SequencePhenotype.java#L6)\
+`public final String[] NUCLEOBASES = new String[]{"A", "C", "G", "T"};`
+- Not entirely sure if these are the letters we should be using
  
 [fields](https://github.com/thienktran/antigen/blob/f4317139b1d8c9b228f203b26c61847faf137322/SequencePhenotype.java#L9)\
 `private String sequence;`
