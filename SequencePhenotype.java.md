@@ -43,6 +43,8 @@ Here's a trivial static method if you would like to try out the class:
 >             System.out.println("(2) AGTCTTCCG after mutate(): " + seq2);
 >             System.out.println();
 >
+>             System.out.println("Distance: " + constructor.distance(seq1));
+>             System.out.println("Distance: " + constructor.distance(seq2));
 >             System.out.println("Distance: " + seq1.distance(seq2));
 >         }
 
